@@ -1,0 +1,7 @@
+build/
+*.o
+a.out
+__pycache__/
+.vscode/
+.DS_Store
+chip.bin
